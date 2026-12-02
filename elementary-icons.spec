@@ -1,10 +1,10 @@
 Summary:	Elementary icons
 Name:		elementary-icons
 Version:	3.1
-Release:	12
+Release:	13
 License:	GPLv2
 Group:		Graphical desktop/Other
-Url:		https://danrabbit.deviantart.com/art/elementary-Icons-65437279
+Url:		https://www.deviantart.com/danrabbit/art/elementary-Icons-65437279
 Source0:	elementaryicons%{version}.tar.gz
 Source1:	rosa-icons-replace-1.0.3.tar.gz
 BuildArch:	noarch
